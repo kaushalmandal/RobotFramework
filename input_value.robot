@@ -9,3 +9,4 @@ input value in text box
     maximize browser window
     input text    xpath://input[@id='name']      kaushal
     input text    xpath://input[@id='email']   kaushal.mandal000@gmail.com
+

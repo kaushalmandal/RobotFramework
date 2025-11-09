@@ -24,3 +24,4 @@ TC4 user sanity testcases2
     log to console    This is sanity test cases2
     log to console    This is another sanity test cases2
 
+

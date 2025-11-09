@@ -12,3 +12,4 @@ Right_click_on_element
     sleep    2s
     drag and drop    xpath://div[@id='draggable']   xpath://div[@id='droppable']
     sleep    2s
+

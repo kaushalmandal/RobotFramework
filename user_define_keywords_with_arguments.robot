@@ -17,3 +17,4 @@ LaunchBrowser
     maximize browser window
     ${title}=   get title
     [Return]    ${title}
+

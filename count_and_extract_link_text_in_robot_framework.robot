@@ -21,3 +21,4 @@ LaunchBrowser
     open browser    ${app_url}  ${browser}
     maximize browser window
     sleep    5s
+
